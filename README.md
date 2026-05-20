@@ -1,6 +1,6 @@
 # SOC RDP Lab Troubleshooting & Detection Project
 
-##Overview
+## Overview
 This project simulates remote access and authentication monitoring in a vitrual SOC lab environment using Kali Linux, Windows 10, and Splunk.
 
 The objective was to:
